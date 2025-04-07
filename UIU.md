@@ -16,3 +16,12 @@ dal imamo navaigaciju ko slide, hamburger !!!
 back i forward ikonice nesme biti prevec
 
 
+svaki ekran ima naslov u trackpadu (kupnja karata, moja voznja), gdje se trenutno nalazi korisnik u aplikaciji
+
+karta moze boje
+
+ikonice minimalne koje su na templateu
+ne prevec vremena za dizajn logo
+
+
+
