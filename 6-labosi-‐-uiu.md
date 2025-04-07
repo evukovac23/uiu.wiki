@@ -15,4 +15,5 @@ Moras pokazati i primjer kako to izgleda
 platforma za vise firmi koje nude transport i parking!
 
 UVIJEK NASLOV NA TOME STO SE DOGADA/GDJE SE TRENUTNO NALAZIMO!!
+
 s konkretni primjerima npr lisabon SVE TO TOCNO KAK BI BILO MORAMO NEMA XYZ bllablbabl
